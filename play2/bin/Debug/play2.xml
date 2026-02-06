@@ -1,0 +1,111 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+play2
+</name>
+</assembly>
+<members>
+<member name="T:play2.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources._111_Black_gaming_mouse_Photos_for_Lazada__Qoo10__Carousell_Shopee___Ebay_Sellers">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Complimentary_Image_of_Crimson_Question_Mark___Access_Free_Pics_and_Art">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Dell_Optiplex_9020_Desktop_Computer">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Download_Windows_Symbol_Brand_Logo_With_Name_Blue_Design_Microsoft_Software_Vector_Illustration">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.e92f6dba_ff36_42b2_95ba_62f86abc6ff7">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.f68ceee5_d1a2_470a_839a_d4c2b1d8c1b3">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.How_to_Mod_a_Computer_Case">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Laptop_mockup">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Lockscreen___Backround">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.Realistic_and_mystic_photography_of_Macbook_Pro_2024">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.تنزيل">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.تنزيل__1_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.تنزيل__2_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.تنزيل__3_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.تنزيل__4_">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.حاسب_مكتبي">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:play2.My.Resources.Resources.کیبورد_هویت_مدل_KB609_1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+</members>
+</doc>
